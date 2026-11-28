@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Checker</title>
+<style>
+:root { --bg: #fafafa; --fg: #1d1d1d; --muted: #666; --line: #ddd; --card: #fff; --good: #1b7d3a; --bad: #b3261e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #151515; --fg: #eee; --muted: #aaa; --line: #333; --card: #1f1f1f; --good: #6fd38f; --bad: #ff8a80; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 24px 16px 60px; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+p.sub { color: var(--muted); margin: 0 0 20px; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+textarea { width: 100%; box-sizing: border-box; min-height: 140px; font: 13px ui-monospace, monospace; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+button { background: #555; color: #fff; border: 0; border-radius: 8px; padding: 8px 16px; font: inherit; cursor: pointer; }
+button:hover { background: #444; }
+.good { color: var(--good); font-weight: 600; } .bad { color: var(--bad); font-weight: 600; }
+.hint { color: var(--muted); font-size: 13px; }
+.pv { border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin: 10px 0; }
+table { border-collapse: collapse; font-size: 13px; margin-top: 10px; overflow-x: auto; display: block; }
+td, th { border: 1px solid var(--line); padding: 3px 6px; text-align: center; }
+a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1>Agent checker · Comprobador de agentes</h1>
+<p class="sub">Checks an AI agent for Offlined before you send it. Your files stay in your browser.<br>
+Comprueba un agente de IA para Offlined antes de enviarlo. Tus archivos no salen de tu navegador.</p>
+<div class="box">
+  <p>Agent · Agente: <input type="file" id="file" accept=".json,application/json"></p>
+  <p>Avatar (PNG, optional · opcional): <input type="file" id="avatar" accept="image/png"></p>
+  <p>…or paste it · …o pégalo:</p>
+  <textarea id="paste" spellcheck="false" placeholder='{ "format": "offlined-agent/1", … }'></textarea>
+  <button id="go">Check · Comprobar</button>
+</div>
+<div class="box" id="out"><p class="hint">The result appears here. · El resultado sale aquí.</p></div>
+<p class="hint"><a href="https://github.com/Aruvaro-Chulvi/OfflinedAgents/blob/main/kit/FORMAT.md">Format · Formato</a> ·
+<a href="https://github.com/Aruvaro-Chulvi/OfflinedAgents/blob/main/REVIEW.md">Rules · Normas</a> ·
+<a href="https://github.com/Aruvaro-Chulvi/OfflinedAgents/blob/main/CONTRIBUTING.md">How to send an agent</a> ·
+<a href="https://github.com/Aruvaro-Chulvi/OfflinedAgents/blob/main/CONTRIBUTING.es.md">Cómo enviar un agente</a> ·
+<a href="../">All agents · Todos los agentes</a></p>
+</main>
+<script src="check.js"></script>
+</body>
+</html>

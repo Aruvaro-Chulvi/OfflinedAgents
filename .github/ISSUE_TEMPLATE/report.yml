@@ -1,0 +1,19 @@
+name: "⚠️ Problem with an agent / Problema con un agente"
+description: "An agent that answers badly, says something inappropriate or breaks a rule. / Un agente que contesta mal, dice algo inapropiado o incumple una norma."
+title: "[Problem] "
+labels: ["problem"]
+body:
+  - type: input
+    id: agent
+    attributes:
+      label: "Agent / Agente"
+      description: "Its name or id (a.user.slug). · Su nombre o su id (a.usuario.slug)."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened / Qué pasó"
+      description: "What you asked, what it answered (copy it), the language and the model. Do not include personal data. · Qué preguntaste, qué contestó (cópialo), el idioma y el modelo. No incluyas datos personales."
+    validations:
+      required: true
