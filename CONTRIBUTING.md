@@ -8,7 +8,7 @@
 
 **In Offlined (easiest):**
 1. Create it in «Agents» → «My agents» → «New agent», in your language. Chat with it until it answers the way you want.
-2. Open it again and press **«Send to the community»**. Offlined translates it to the other 9 languages with its local AI model and shows you the result to review. It then saves the `.json` file (and the avatar as `.png`) and opens the form.
+2. Open it again and press **«Export to share»**. Offlined translates it to the other 9 languages with its local AI model and shows you the result to review. It then saves the `.json` file (and the avatar as `.png`) in your `Exports\Community` folder. All offline: Offlined never connects to GitHub nor sends anything. If you want to share it, you upload it yourself from your computer with the form (step 3).
 
 **By hand or with an AI assistant:** follow [kit/FORMAT.md](kit/FORMAT.md) or use [kit/PROMPT.md](kit/PROMPT.md).
 

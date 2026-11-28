@@ -1,8 +1,8 @@
 # Make an agent with an AI assistant · Haz un agente con un asistente de IA
 
-The easiest way is inside Offlined: create the agent in «My agents», try it, and use «Send to the community» (it translates it to the 10 languages for you). If you prefer an AI assistant (Claude, ChatGPT…), copy this prompt, describe your agent in the first lines and paste it.
+The easiest way is inside Offlined: create the agent in «My agents», try it, and use «Export to share» (it translates it to the 10 languages for you, offline). If you prefer an AI assistant (Claude, ChatGPT…), copy this prompt, describe your agent in the first lines and paste it.
 
-La forma más fácil es dentro de Offlined: crea el agente en «Mis agentes», pruébalo y usa «Enviar a la comunidad» (lo traduce a los 10 idiomas por ti). Si prefieres un asistente de IA (Claude, ChatGPT…), copia este texto, describe tu agente en las primeras líneas y pégalo.
+La forma más fácil es dentro de Offlined: crea el agente en «Mis agentes», pruébalo y usa «Exportar para compartir» (lo traduce a los 10 idiomas por ti, sin conexión). Si prefieres un asistente de IA (Claude, ChatGPT…), copia este texto, describe tu agente en las primeras líneas y pégalo.
 
 ---
 

@@ -6,7 +6,7 @@ Agentes de IA para [Offlined](https://www.offlined.org) hechos por su comunidad:
 
 - 🌍 **Ver los agentes:** https://aruvaro-chulvi.github.io/OfflinedAgents/
 - 💬 **Usarlos:** en Offlined, «Agentes» → «Comunidad» → «Añadir».
-- 🛠️ **Hacer uno:** en Offlined (Mis agentes → tu agente → «Enviar a la comunidad»), o a mano / con un asistente de IA: [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
+- 🛠️ **Hacer uno:** en Offlined (Mis agentes → tu agente → «Exportar para compartir», y lo subes tú aquí), o a mano / con un asistente de IA: [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
 
 > **Enviar un agente no lo publica.** Cada agente lo comprueba un bot y después lo **revisa a mano** el responsable siguiendo [REVIEW.md](REVIEW.md). Puede tardar, te pueden pedir cambios y puede no aceptarse. **Solo se publican agentes aptos para todos, también para niños.**
 

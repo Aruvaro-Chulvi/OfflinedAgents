@@ -6,7 +6,7 @@ AI agents for [Offlined](https://www.offlined.org) made by its community: charac
 
 - 🌍 **See the agents:** https://aruvaro-chulvi.github.io/OfflinedAgents/
 - 💬 **Use them:** in Offlined, «Agents» → «Community» → «Add».
-- 🛠️ **Make one:** in Offlined (My agents → your agent → «Send to the community»), or by hand / with an AI assistant: [CONTRIBUTING.md](CONTRIBUTING.md).
+- 🛠️ **Make one:** in Offlined (My agents → your agent → «Export to share», then you upload it here), or by hand / with an AI assistant: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 > **Sending an agent does not publish it.** Every agent is checked by a bot and then **reviewed by hand** by the maintainer following [REVIEW.md](REVIEW.md). It may take a while, you may be asked for changes, and it may not be accepted. **Only agents suitable for everyone, also children, are published.**
 

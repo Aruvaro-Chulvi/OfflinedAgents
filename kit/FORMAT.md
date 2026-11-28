@@ -1,6 +1,6 @@
 # Agent format (`offlined-agent/1`)
 
-An agent is one UTF-8 JSON file (up to 512 KB) plus an optional `avatar.png`. Offlined creates both for you from an agent you made in its editor («Send to the community»), translating it to the 10 languages with its local AI model. You can also write it by hand or with an AI assistant ([PROMPT.md](PROMPT.md)).
+An agent is one UTF-8 JSON file (up to 512 KB) plus an optional `avatar.png`. Offlined creates both for you from an agent you made in its editor («Export to share»), translating it to the 10 languages with its local AI model, without internet, in your `Exports\Community` folder. You upload them yourself with the «New AI agent» form. You can also write it by hand or with an AI assistant ([PROMPT.md](PROMPT.md)).
 
 ```json
 {

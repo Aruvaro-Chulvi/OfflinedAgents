@@ -22,8 +22,8 @@ body:
     attributes:
       label: "Agent file / Archivo del agente"
       description: |
-        Drag your `.json` file into this box (it becomes a link). Only one agent per issue. Offlined creates it for you with «Send to the community» in the agent editor.
-        Arrastra tu archivo `.json` a esta caja (se convierte en un enlace). Un solo agente por issue. Offlined te lo crea con «Enviar a la comunidad» en el editor de agentes.
+        Drag your `.json` file into this box (it becomes a link). Only one agent per issue. Offlined saves it in your `Exports\Community` folder with «Export to share» in the agent editor.
+        Arrastra tu archivo `.json` a esta caja (se convierte en un enlace). Un solo agente por issue. Offlined lo guarda en tu carpeta `Exports\Community` con «Exportar para compartir» en el editor de agentes.
       placeholder: "[my_agent.json](https://github.com/user-attachments/files/…)"
     validations:
       required: true

@@ -8,7 +8,7 @@
 
 **En Offlined (lo más fácil):**
 1. Créalo en «Agentes» → «Mis agentes» → «Nuevo agente», en tu idioma. Charla con él hasta que conteste como quieres.
-2. Ábrelo otra vez y pulsa **«Enviar a la comunidad»**. Offlined lo traduce a los otros 9 idiomas con su modelo de IA local y te enseña el resultado para que lo revises. Después guarda el archivo `.json` (y el avatar como `.png`) y abre el formulario.
+2. Ábrelo otra vez y pulsa **«Exportar para compartir»**. Offlined lo traduce a los otros 9 idiomas con su modelo de IA local y te enseña el resultado para que lo revises. Después guarda el archivo `.json` (y el avatar como `.png`) en tu carpeta `Exports\Community`. Todo sin conexión: Offlined no se conecta a GitHub ni envía nada. Si quieres compartirlo, lo subes tú desde tu ordenador con el formulario (paso 3).
 
 **A mano o con un asistente de IA:** sigue [kit/FORMAT.md](kit/FORMAT.md) o usa [kit/PROMPT.md](kit/PROMPT.md).
 
